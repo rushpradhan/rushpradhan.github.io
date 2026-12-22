@@ -10,95 +10,85 @@
 <meta property="og:image" content="https://rushpradhan.github.io/banner.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231f3f49'/><text x='16' y='24' text-anchor='middle' font-family='Times New Roman,serif' font-size='25' fill='%23ece4d4'>R</text></svg>">
 <style>
-:root{--deep:#1f3f49;--pale:#ece4d4;--haze:#a9bfc0;--bg:#2b515c;--ink:#ece4d4;--mute:#b9cbcb;--line:#4a6f79;--clay:#d79a78}
+:root{--night:#152d35;--deep:#1f3f49;--mid:#2b515c;--pale:#ece4d4;--haze:#b9cbcb;--clay:#d79a78;--line:#4a6f79}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;background:var(--deep)}
-body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 "Times New Roman",Times,"Liberation Serif",serif;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:60px;background:var(--night)}
+body{margin:0;background:var(--night);color:var(--pale);font:19px/1.45 "Times New Roman",Times,"Liberation Serif",serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
-h1,h2,h3{font-weight:400;letter-spacing:-.015em;line-height:1.1;text-wrap:balance}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--clay)}
-a:hover{text-decoration-color:currentColor}
-:focus-visible{outline:2px solid var(--clay);outline-offset:4px;border-radius:4px}
-.w{max-width:1020px;margin:auto;padding-inline:24px}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 30px;padding-block:18px;font-size:17px;color:var(--haze)}
-nav a{text-decoration:none;padding-block:9px}nav a:hover{color:var(--pale)}
-.hero{text-align:center;background:var(--deep);color:var(--pale);padding-bottom:clamp(40px,6vw,76px)}
-.night{background:var(--deep);color:var(--pale);--line:#3d5c65;--mute:#a9bfc0;margin-top:clamp(80px,11vw,140px);padding-bottom:clamp(80px,11vw,140px)}
-.night section:first-child{padding-top:clamp(70px,10vw,120px)}
-main section{padding-top:clamp(70px,10vw,120px)}
-h1{font-size:clamp(3.1rem,7.4vw,5.6rem);letter-spacing:-.03em;margin-top:clamp(36px,6vw,76px)}
-.intro{max-width:34em;margin:18px auto 0;font-size:clamp(1.2rem,2vw,1.45rem);line-height:1.4;text-wrap:balance}
-.intro p+p{color:var(--haze);font-size:1.15rem;margin-top:14px}
-#rig{display:block;width:100%;max-width:860px;height:auto;margin:clamp(20px,4vw,44px) auto 0;touch-action:pan-y;user-select:none}
-#rig .grab{cursor:grab;touch-action:none}#rig .grab:active{cursor:grabbing}
-.ctl{display:flex;flex-wrap:wrap;gap:2px 30px;align-items:center;justify-content:center;padding-top:22px;color:var(--haze);font-size:17px}
-.ctl label{display:flex;gap:14px;align-items:center}
-input[type=range]{accent-color:var(--clay);width:180px;height:44px}
-.ctl output{min-width:15em;text-align:left;font-variant-numeric:tabular-nums}
-.ctl small{width:100%;font-size:15px}
-section{padding-top:clamp(90px,13vw,170px)}
-h2{font-size:clamp(2.2rem,4.6vw,3.3rem);text-align:center;margin-bottom:clamp(30px,4vw,52px)}
-details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 30px;align-items:baseline;padding-block:22px}
-summary::-webkit-details-marker{display:none}
-summary h3{font-size:clamp(1.45rem,2.6vw,1.8rem)}
-summary span{color:var(--mute)}summary span::after{content:"+";color:var(--clay);display:inline-block;width:1.3em;text-align:right}details[open] summary span::after{content:"\2212"}
-summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:var(--clay)}
-.in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px 56px;padding-bottom:34px}
-.in .side{color:var(--mute)}
-.more{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px;margin-top:44px}
-.more span{color:var(--mute);display:block}
-.pubs{list-style:none}.pubs li{padding-block:20px;border-top:1px solid var(--line)}.pubs li:last-child{border-bottom:1px solid var(--line)}
-.pubs a{font-size:1.3rem;line-height:1.3;text-decoration:none;display:block}.pubs a:hover{text-decoration:underline;text-decoration-thickness:1px}
-.pubs span,dt{color:var(--mute)}
-dl{display:grid;grid-template-columns:210px minmax(0,1fr)}dt,dd{border-top:1px solid var(--line);padding-block:15px}
-footer{text-align:center;background:var(--bg);padding-block:clamp(70px,10vw,120px) 34px}
-footer .big{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.15}
-footer p{margin:70px auto 0;font-size:15px;color:var(--mute);max-width:62ch}
-@media(max-width:760px){.in,.more,dl{grid-template-columns:minmax(0,1fr)}summary{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border:0;padding-top:2px}nav{gap:0 22px}.ctl output{text-align:center}.ctl label{white-space:nowrap}input[type=range]{width:130px}}
+h1,h2,h3{font-weight:400;letter-spacing:-.022em;line-height:1.06;text-wrap:balance}
+a{color:inherit}:focus-visible{outline:2px solid var(--clay);outline-offset:4px;border-radius:6px}
+nav{position:sticky;top:0;z-index:5;background:rgba(21,45,53,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav div{max-width:1080px;margin:auto;padding:0 22px;display:flex;align-items:center;gap:26px;height:52px;font-size:16.5px;color:var(--haze)}
+nav a{text-decoration:none;padding-block:13px}nav a:hover{color:var(--pale)}nav a:first-child{margin-right:auto;color:var(--pale)}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 12px 12px}
+.t{background:var(--deep);text-align:center;padding:clamp(44px,5.4vw,72px) clamp(18px,3vw,44px) clamp(28px,3vw,40px);display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.t.w{grid-column:1/-1}.t.m{background:var(--mid)}
+.t h2{font-size:clamp(2.1rem,3.7vw,3.2rem)}.t.w h2{font-size:clamp(2.5rem,5.4vw,4.4rem)}
+.t>p{font-size:clamp(1.2rem,1.8vw,1.5rem);line-height:1.3;color:var(--haze);margin-top:12px;max-width:26em;text-wrap:balance}
+.t>p.motto{font-size:clamp(1.6rem,3.1vw,2.5rem);line-height:1.18;color:var(--pale);max-width:21em;margin-top:20px}.motto+p{font-size:clamp(1.1rem,1.5vw,1.3rem)!important}
+h1{font-size:clamp(3.3rem,8.4vw,6.6rem);letter-spacing:-.035em}
+.b{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap;justify-content:center}
+.b a,.b button,dialog button{font:inherit;font-size:17px;line-height:1.2;color:var(--night);background:var(--clay);border:1.5px solid var(--clay);border-radius:24px;padding:11px 22px;min-height:44px;cursor:pointer;text-decoration:none}
+.b a.o{background:none;color:var(--clay)}.b a:hover,.b button:hover{background:#e3ad8e;border-color:#e3ad8e;color:var(--night)}
+.t>svg{display:block;width:100%;height:auto;margin-top:auto;padding-top:26px;user-select:none}
+#s-elv{overflow:visible}#rig{max-width:820px;touch-action:pan-y}#rig .grab{cursor:grab;touch-action:none}#rig .grab:active{cursor:grabbing}
+.c{display:flex;gap:14px;align-items:center;justify-content:center;color:var(--haze);font-size:16.5px;margin-top:14px;min-height:44px}
+input[type=range]{accent-color:var(--clay);width:170px;height:44px;margin:0}
+.t small{display:block;color:var(--haze);font-size:15.5px}
+.me{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 48px;max-width:1000px;margin:44px auto 10px;text-align:left}
+.me h3{font-size:1.6rem;margin-bottom:8px}.me p{color:var(--haze)}
+.lst{list-style:none;width:100%;max-width:880px;margin-top:34px;text-align:left}
+.lst li{border-top:1px solid var(--line);padding-block:16px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:4px 36px}
+.lst span{color:var(--haze)}.lst a{text-decoration-color:var(--clay);text-underline-offset:4px;text-decoration-thickness:1px}
+dl{display:grid;grid-template-columns:210px minmax(0,1fr);width:100%;max-width:880px;margin-top:34px;text-align:left}
+dt,dd{border-top:1px solid var(--line);padding-block:14px}dt{color:var(--haze)}
+footer{text-align:center;color:var(--haze);font-size:15.5px;padding:26px 22px 36px}
+dialog{background:var(--pale);color:#1b343c;border:0;border-radius:24px;padding:clamp(28px,5vw,52px);max-width:640px;width:calc(100% - 32px);font-size:20px}
+dialog::backdrop{background:rgba(10,24,29,.72)}
+dialog h3{font-size:2.3rem;margin-bottom:16px}dialog p+p{margin-top:16px}dialog .k{color:#4b6168;font-size:17px;border-top:1px solid #c9bfa9;padding-top:14px}
+dialog button{margin-top:24px;background:#1f3f49;border-color:#1f3f49;color:var(--pale)}
+.pt{transition:transform 1.1s cubic-bezier(.3,.1,.2,1)}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);gap:10px;padding:0 8px 8px}.me,.lst li,dl{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border:0;padding-top:2px}nav div{gap:18px}nav .x{display:none}#rig{width:112%;margin-inline:-6%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="hero"><div class="w">
-  <nav><a href="#work">Work</a><a href="#papers">Papers</a><a href="#background">Background</a><a href="https://www.linkedin.com/in/rush-pradhan/">LinkedIn</a></nav>
-  <h1 id="top">Rush Pradhan</h1>
-  <div class="intro"><p>I’m passionate about building machines and understanding how they work, from the first sketch to the workshop floor.</p><p>Studying industrial engineering at Grenoble INP, and always learning.</p></div>
-  <svg id="rig" viewBox="-640 -400 1280 610" role="img" aria-label="Front view of a double-wishbone suspension. Simplified. Drag a wheel up or down and the linkage follows."></svg>
-  <div class="ctl"><label for="lift"><span>Left wheel: down</span> <input type="range" id="lift" min="-70" max="70" value="0" aria-label="Move the left wheel down or up"> up</label><output id="read"></output><small>You can also drag either wheel up or down. Let go and it springs back.</small></div>
-</div></div>
-<main class="w">
-<section id="work"><h2>Work</h2>
-  <details open><summary><h3>Electric lightweight vehicle</h3><span>Commissioned in 3 months</span></summary><div class="in"><p>Took the vehicle from incoming parts to final functional tests with the project team. I inspected parts against the drawings, reworked those that didn’t fit, fitted the steering, brakes and drivetrain, and integrated the motor, battery, sensors and wiring.</p><p class="side">Internship, G-SCOP laboratory, Grenoble, 2026<br>Assembly, dimensional inspection, e-drive, 5S</p></div></details>
-  <details><summary><h3>Chassis simulation and front suspension</h3><span>ANSYS and SOLIDWORKS</span></summary><div class="in"><p>Built the ANSYS beam model of the chassis and checked it under static, frontal-impact and torsion loads. Torsion was the worst case. Designed the bolt-on double-wishbone front suspension, from three concepts to a full SOLIDWORKS assembly.</p><p class="side">Small-V, a Vhélio vehicle upgrade for a client<br>2025 to 2026, team of 6<br>ANSYS, SOLIDWORKS</p></div></details>
-  <details><summary><h3>Predicting machine failures</h3><span>Machine learning</span></summary><div class="in"><p>Trained models to warn when a machine is about to fail. Failures are rare, so a simple model misses most of them. We compared five types of model on 10,000 machine records, and the final one spotted most of the failures.</p><p class="side">Grenoble INP, 2026, team of 4<br>R, caret, neural network, SVM</p></div></details>
-  <details><summary><h3>Nutcracker for metal 3D printing</h3><span>In progress</span></summary><div class="in"><p>Topology optimisation under mass and stiffness limits, then rebuilding the shape and planning the build direction and supports for printing.</p><p class="side">Grenoble INP, since November 2026, team of 5<br>SOLIDWORKS, Altair Inspire, Rhino</p></div></details>
-  <details><summary><h3>VR training for EV battery packs</h3><span>In progress</span></summary><div class="in"><p>Training that lets technicians practise taking battery packs apart before they touch live high voltage. It includes a 42-part pack model and feedback based on how serious each mistake is.</p><p class="side">Grenoble INP, since October 2026, individual<br>SkyReal VR, FMEA, process design</p></div></details>
-  <details><summary><h3>Eddy current separator</h3><span>Built and tested</span></summary><div class="in"><p>A prototype that sorts light waste into ferrous metal, non-ferrous metal and non-metal. Taken from CAD through welding and lathe work to electrical testing.</p><p class="side">IOE Thapathali, Nepal, 2023, team of 5<br>SOLIDWORKS, welding, lathe, GD&amp;T</p></div></details>
-  <ul class="more">
-    <li>Semiconductor waiting times <span>Analysed 35,763 process steps in R to find where waiting builds up.</span></li>
-    <li>94 intermediate vehicles, classified <span>Individual research project. Article in revision.</span></li>
-    <li>Emergency department simulation <span>Assumptions and scenarios for a FlexSim Healthcare model.</span></li>
-    <li>Bugatti Bolide surface model <span>Full body in SOLIDWORKS surfacing. Personal project.</span></li>
-  </ul>
-</section>
+<nav><div><a href="#top">Rush Pradhan</a><a href="#work">Work</a><a href="#me">Working with me</a><a class="x" href="#papers">Papers</a><a class="x" href="#background">Background</a></div></nav>
+<main>
+<section class="t w" id="top"><h1>Rush Pradhan</h1><p class="motto">If we know what we’re building and why, we can figure out the how together.</p><p>I’m passionate about building machines and understanding how they work.</p><div class="b"><a href="#work">See my work</a><a class="o" href="https://www.linkedin.com/in/rush-pradhan/">Get in touch</a></div>
+<svg id="rig" viewBox="-640 -400 1280 610" role="img" aria-label="Front view of a simplified double-wishbone suspension. Drag a wheel up or down and the linkage follows."></svg>
+<label class="c"><span>Left wheel: down</span> <input type="range" id="lift" min="-70" max="70" value="0" aria-label="Move the left wheel down or up"> up</label><small><span id="read"></span>. You can also drag either wheel.</small></section>
+<span id="work" style="display:contents"></span>
+<section class="t w m" id="elv"><h2>Electric lightweight vehicle</h2><p>From boxes of parts to a running vehicle, in three months.</p><div class="b"><button data-d="elv">Learn more</button></div><svg id="s-elv" role="img"></svg><label class="c">Put it together <input type="range" id="r-elv" min="0" max="100" value="0"></label></section>
+<section class="t " id="chassis"><h2>Chassis and suspension</h2><p>Twisted and crashed on a computer first.</p><div class="b"><button data-d="chassis">Learn more</button></div><svg id="s-chassis" role="img"></svg><label class="c">Twist it <input type="range" id="r-chassis" min="0" max="100" value="0"></label></section>
+<section class="t m" id="fail"><h2>Predicting machine failures</h2><p>Finding the few machines about to break.</p><div class="b"><button data-d="fail">Learn more</button></div><svg id="s-fail" role="img"></svg><label class="c">Find them <input type="range" id="r-fail" min="0" max="100" value="0"></label></section>
+<section class="t m" id="nut"><h2>3D-printed nutcracker</h2><p>Metal only where it’s needed.</p><div class="b"><button data-d="nut">Learn more</button></div><svg id="s-nut" role="img"></svg><label class="c">Remove metal <input type="range" id="r-nut" min="0" max="100" value="0"></label></section>
+<section class="t " id="vr"><h2>VR battery training</h2><p>Practise safely, before touching the real thing.</p><div class="b"><button data-d="vr">Learn more</button></div><svg id="s-vr" role="img"></svg><label class="c">Lift the lid <input type="range" id="r-vr" min="0" max="100" value="0"></label></section>
+<section class="t w" id="eddy"><h2>Eddy current separator</h2><p>Three kinds of waste, sorted by one machine.</p><div class="b"><button data-d="eddy">Learn more</button></div><svg id="s-eddy" role="img"></svg><label class="c">Run the belt <input type="range" id="r-eddy" min="0" max="100" value="0"></label></section>
+<section class="t w m" id="me"><h2>Working with me</h2><p>What I’m like on a team.</p>
+<div class="me"><div><h3>I like the workshop</h3><p>On the electric vehicle I checked parts, drilled and milled the ones that didn’t fit, and helped fit the motor and battery.</p></div><div><h3>I like explaining</h3><p>I taught machine design, CAD and engineering drawing to more than 100 students in Nepal.</p></div><div><h3>I like working in teams</h3><p>Most of my projects were done with two to six people. I’ve studied and worked in Nepal and France.</p></div></div></section>
+<section class="t" id="papers"><h2>Papers</h2><p>Three published, on cleaner transport and useful machines.</p><ul class="lst">
+<li style="display:block"><a href="https://doi.org/10.3126/injet-indev.v2i1.82494">Lifecycle cost and carbon emissions evaluation of electric and gasoline vehicles in Kathmandu</a><br><span>First author, 2025</span></li>
+<li style="display:block"><a href="https://doi.org/10.3126/jiee.v9i1.82593">Design, fabrication, and testing of trommel screening machine for fertilizer grading</a><br><span>Co-author, 2026</span></li>
+<li style="display:block"><a href="https://doi.org/10.3126/jiee.v8i1.81156">Mitigating vehicular emissions in Kathmandu valley by a clean energy approach</a><br><span>Co-author, 2025</span></li></ul></section>
+<section class="t" id="more"><h2>More projects</h2><p>Smaller pieces I learned a lot from.</p><ul class="lst">
+<li style="display:block">Bugatti Bolide surface model<br><span>The full body in SOLIDWORKS, for fun</span></li>
+<li style="display:block">Semiconductor waiting times<br><span>Finding where 35,763 process steps get stuck, in R</span></li>
+<li style="display:block">94 intermediate vehicles, classified<br><span>Individual research, article in revision</span></li>
+<li style="display:block">Emergency department simulation<br><span>Assumptions and scenarios for a FlexSim model</span></li></ul></section>
+<section class="t w m" id="background"><h2>Background</h2><dl>
+<dt>2025 to 2027</dt><dd>MSc Sustainable Industrial Engineering, Grenoble INP, France. FuturProd excellence scholarship, renewed for the second year.</dd>
+<dt>2024 to 2025</dt><dd>Part-time lecturer in machine design, CAD and engineering drawing at three colleges in Nepal.</dd>
+<dt>2024</dt><dd>Industrial engineering intern, Lalitpur Metropolitan City Office, Nepal. Designed a vehicle workshop and sized a waste segregation plant.</dd>
+<dt>2019 to 2024</dt><dd>Bachelor of Engineering in Industrial Engineering, Tribhuvan University, Nepal. Top of the Semester Award.</dd>
+<dt>Design and simulation</dt><dd>SOLIDWORKS, ANSYS Mechanical, Altair Inspire, Rhino, FlexSim, GD&amp;T</dd>
+<dt>Data</dt><dd>R, machine learning, statistics, SQL, Python (basics)</dd>
+<dt>Workshop and quality</dt><dd>Inspection, metrology, FMEA, 5S, welding, lathe, drilling and milling</dd>
+<dt>Languages</dt><dd>English (C1), French (B1), Nepali (native)</dd></dl></section>
+<section class="t w" id="hello"><h2>Let’s build something together</h2><p>I’d be glad to hear what you’re working on.</p><div class="b" style="margin-bottom:34px"><a href="https://www.linkedin.com/in/rush-pradhan/">Get in touch on LinkedIn</a></div></section>
 </main>
-<div class="night"><div class="w">
-<section id="papers"><h2>Papers</h2><ul class="pubs">
-  <li><a href="https://doi.org/10.3126/injet-indev.v2i1.82494">Lifecycle cost and carbon emissions evaluation of electric and gasoline vehicles in Kathmandu</a><span>First author, IJETID, 2025</span></li>
-  <li><a href="https://doi.org/10.3126/jiee.v9i1.82593">Design, fabrication, and testing of trommel screening machine for fertilizer grading</a><span>Co-author, JIEE, 2026</span></li>
-  <li><a href="https://doi.org/10.3126/jiee.v8i1.81156">Mitigating vehicular emissions in Kathmandu valley by a clean energy approach</a><span>Co-author, JIEE, 2025</span></li></ul></section>
-<section id="background"><h2>Background</h2><dl>
-  <dt>2025 to 2027</dt><dd>MSc Sustainable Industrial Engineering, Grenoble INP, France. FuturProd excellence scholarship, renewed for the second year.</dd>
-  <dt>2024 to 2025</dt><dd>Part-time lecturer in machine design, CAD and engineering drawing at three colleges in Nepal. Taught more than 100 students.</dd>
-  <dt>2024</dt><dd>Industrial engineering intern, Lalitpur Metropolitan City Office, Nepal. Designed a vehicle workshop and sized a waste segregation plant.</dd>
-  <dt>2019 to 2024</dt><dd>Bachelor of Engineering in Industrial Engineering, Tribhuvan University, Nepal. Top of the Semester Award.</dd>
-  <dt>Design and simulation</dt><dd>SOLIDWORKS, ANSYS Mechanical, Altair Inspire, Rhino, FlexSim, GD&amp;T</dd>
-  <dt>Data</dt><dd>R, machine learning, statistics, SQL, Python (basics)</dd>
-  <dt>Workshop and quality</dt><dd>Inspection, metrology, FMEA, 5S, welding, lathe, drilling and milling</dd>
-  <dt>Languages</dt><dd>English (C1), French (B1), Nepali (native)</dd></dl></section>
-</div></div>
-<footer><div class="w"><a class="big" href="https://www.linkedin.com/in/rush-pradhan/">Say hello on LinkedIn</a><p>Website built with AI help (Claude). <a href="https://github.com/rushpradhan">GitHub</a></p></div></footer>
+<footer>Website and illustrations made with AI help (Claude). The illustrations are simplified and don’t show the real designs. <a href="https://github.com/rushpradhan">GitHub</a></footer>
+<dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><p id="d1"></p><p class="k" id="d2"></p><button id="dx">Close</button></dialog>
 <script>
 {
 /* Double wishbone, front view, in millimetres. Each side is solved as a four-bar linkage:
@@ -154,6 +144,94 @@ const run=()=>{if(!raf)raf=requestAnimationFrame(tick)};
 const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)run()});io.observe(S);
 sides.forEach(draw);say();run();
 
+/* ---------- project panels: every picture is drawn from one slider value, 0 to 1 ---------- */
+const PALE='#ece4d4',HAZE='#8fabaf',CLAY='#d79a78',DARK='#122a32',SOFT='#3f6670';
+const svg=(id,vb,label)=>{const s=document.getElementById('s-'+id);s.setAttribute('viewBox',vb);s.setAttribute('aria-label',label);return s};
+const L=(p,pts,c,w,close)=>el('path',{d:'M'+pts.map(q=>q.map(v=>v.toFixed(1)).join(' ')).join('L')+(close?'Z':''),fill:'none',stroke:c,'stroke-width':w,'stroke-linecap':'round','stroke-linejoin':'round'},p);
+const ease=t=>t*t*(3-2*t),seg=(t,a,b)=>ease(Math.max(0,Math.min(1,(t-a)/(b-a))));
+const draws={};
+
+{ /* vehicle: parts fly in one after another */
+const s=svg('elv','0 50 1000 330','Simplified side view of a light electric vehicle that assembles from its parts');
+el('rect',{x:120,y:352,width:760,height:5,rx:2.5,fill:SOFT},s);
+const P=[],part=(dx,dy,a,f)=>{const g=el('g',{},s);f(g);P.push({g,dx,dy,a})};
+const wheel=(g,x,r)=>{el('circle',{cx:x,cy:352-r,r:r-9,fill:'none',stroke:DARK,'stroke-width':18},g);el('circle',{cx:x,cy:352-r,r:r-20,fill:'none',stroke:HAZE,'stroke-width':4},g);for(let i=0;i<9;i++){const a=i*Math.PI/4.5;L(g,[[x+9*Math.cos(a),352-r+9*Math.sin(a)],[x+(r-20)*Math.cos(a),352-r+(r-20)*Math.sin(a)]],HAZE,2)}el('circle',{cx:x,cy:352-r,r:9,fill:PALE},g)};
+part(0,-120,0,g=>{L(g,[[262,286],[330,262],[640,262],[730,286]],PALE,13);L(g,[[330,262],[392,122],[566,112],[688,226],[640,262]],PALE,9);L(g,[[392,122],[440,262]],PALE,7)});
+part(-230,-20,.16,g=>wheel(g,262,66));part(230,-20,.24,g=>wheel(g,730,66));
+part(-150,-150,.36,g=>{el('path',{d:'M420 250h96q14 0 14-12t-14-12h-72l-22-66q-5-12-17-8t-7 16z',fill:HAZE},g)});
+part(-40,95,.48,g=>{el('rect',{x:348,y:270,width:118,height:36,rx:8,fill:CLAY},g);el('rect',{x:362,y:281,width:70,height:14,rx:4,fill:PALE,opacity:.8},g)});
+part(120,100,.58,g=>{el('circle',{cx:560,cy:284,r:25,fill:CLAY},g);el('circle',{cx:560,cy:284,r:9,fill:DARK},g);L(g,[[560,284],[590,312]],PALE,6);L(g,[[578,314],[602,310]],PALE,8)});
+part(190,-140,.68,g=>{L(g,[[668,262],[622,188]],PALE,7);L(g,[[600,192],[642,180]],PALE,9)});
+part(0,-190,.78,g=>{el('path',{d:'M362 116q14-18 40-19l160-7q22 0 38 15l98 104-14 13-98-99q-9-9-22-9l-158 7q-15 1-26 9z',fill:HAZE},g)});
+draws.elv=t=>P.forEach(p=>{const k=1-seg(t,p.a*.9,p.a*.9+.28);p.g.setAttribute('transform',`translate(${p.dx*k} ${p.dy*k})`);p.g.setAttribute('opacity',(1-.55*k).toFixed(2))});
+}
+{ /* chassis: a beam frame held at one end and twisted at the other, coloured by how far each point moves */
+const s=svg('chassis','0 0 560 350','Simplified beam frame that twists. Colours run from blue, where it moves least, to red, where it moves most');const N=5,K=7,edges=[];
+for(let i=0;i<=N;i++){edges.push([[i,-1,0],[i,1,0]],[[i,-1,1],[i,1,1]],[[i,-1,0],[i,-1,1]],[[i,1,0],[i,1,1]]);if(i<N)for(const y of[-1,1])edges.push([[i,y,0],[i+1,y,0]],[[i,y,1],[i+1,y,1]],[[i,y,i%2],[i+1,y,1-i%2]])}
+const RAMP=[[47,103,224],[43,170,226],[52,196,150],[112,204,62],[226,214,50],[242,146,40],[226,52,40]];
+const ramp=v=>{const x=Math.max(0,Math.min(.9999,v))*(RAMP.length-1),k=Math.floor(x),f=x-k;return RAMP[k].map((c,n)=>c+(RAMP[k+1][n]-c)*f)};
+const MAXA=.72,pos=([i,y,z],t)=>{const a=i/N*t*MAXA,Y=y*.62,Z=(z-.5)*.8;return[(i/N-.5)*3.5,Y*Math.cos(a)-Z*Math.sin(a),Y*Math.sin(a)+Z*Math.cos(a)]};
+const pr=([x,y,z])=>[280+x*112+y*78,158+x*26-y*52-z*96],far=Math.hypot(.62,.4)*2*Math.sin(MAXA/2);
+const g0=el('g',{opacity:.3},s),g1=el('g',{},s);
+edges.forEach(e=>{const l=el('line',{stroke:HAZE,'stroke-width':2.5},g0);line(l,pr(pos(e[0],0)),pr(pos(e[1],0)))});
+const bars=edges.map(()=>Array.from({length:K},()=>el('line',{'stroke-width':6.5,'stroke-linecap':'round'},g1)));
+draws.chassis=t=>{const mix=Math.min(1,t*6);edges.forEach((e,n)=>{const a0=pos(e[0],0),b0=pos(e[1],0),a=pos(e[0],t),b=pos(e[1],t),at=(p,q,f)=>p.map((v,k)=>v+(q[k]-v)*f);
+  for(let k=0;k<K;k++){const f=(k+.5)/K,p=at(a,b,f),q=at(a0,b0,f),move=Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2])/far,c=ramp(move),base=[236,228,212];
+    line(bars[n][k],pr(at(a,b,k/K)),pr(at(a,b,(k+1)/K)));bars[n][k].setAttribute('stroke',`rgb(${c.map((v,m)=>Math.round(base[m]+(v-base[m])*mix))})`)}});key.setAttribute('opacity',(.25+.75*mix).toFixed(2))};
+const key=el('g',{},s);for(let k=0;k<9;k++)el('rect',{x:170+k*24.5,y:322,width:24.5,height:11,fill:`rgb(${ramp(k/8).map(Math.round)})`},key);
+[[160,'end','Moves least'],[400,'start','Moves most']].forEach(([x,a,n])=>{const q=el('text',{x,y:333,'text-anchor':a,fill:'#b9cbcb','font-size':17,'font-family':'Times New Roman,Times,serif'},key);q.textContent=n});
+}
+{ /* 232 machines, 8 of them failing: the real 3.4% share */
+const s=svg('fail','0 0 560 330','Grid of 232 machines, 8 of which are about to fail'),bad=new Set([5,48,80,103,140,152,194,221]),D=[];
+for(let i=0;i<232;i++)D.push([el('circle',{cx:21+(i%29)*18.5,cy:92+Math.floor(i/29)*21,r:6,fill:HAZE},s),bad.has(i)]);
+draws.fail=t=>D.forEach(([c,b])=>{c.setAttribute('fill',b&&t>.08?CLAY:HAZE);c.setAttribute('r',b?6+7*ease(t):6-1.6*ease(t));c.setAttribute('opacity',b?1:1-.62*ease(t))});
+}
+{ /* nutcracker: holes open where metal does little */
+const s=svg('nut','0 0 560 330','Simplified nutcracker whose arms lose metal as holes open'),H=[];
+const arm=f=>{const g=el('g',{transform:f},s);el('path',{d:'M66 0C66-26 90-36 120-34C190-30 230-62 300-60C390-58 470-44 512-30C528-24 526-6 510-6C440-10 380-12 320-10C250-8 190 6 120 14C92 18 66 14 66 0Z',fill:PALE},g);
+ [[172,-15,30,10,-8],[238,-33,30,15,-12],[306,-36,30,16,0],[372,-34,28,13,4],[432,-28,24,9,8],[480,-21,15,5,10]].forEach(h=>H.push([el('ellipse',{cx:h[0],cy:h[1],fill:'#2b515c',transform:`rotate(${h[4]} ${h[0]} ${h[1]})`},g),h]))};
+arm('translate(0 160) rotate(-9 90 0)');arm('translate(0 178) scale(1 -1) rotate(-9 90 0)');
+el('circle',{cx:92,cy:169,r:15,fill:CLAY},s);el('circle',{cx:92,cy:169,r:5,fill:DARK},s);el('ellipse',{cx:205,cy:169,rx:25,ry:21,fill:CLAY},s);L(s,[[181,169],[229,169]],'#a86c4c',2.5);
+draws.nut=t=>H.forEach(([e,h],i)=>{const k=seg(t,(i%6)*.07,.6+(i%6)*.07);e.setAttribute('rx',h[2]*k);e.setAttribute('ry',h[3]*k)});
+}
+{ /* battery pack: lid, then modules */
+const s=svg('vr','0 -34 560 364','Simplified battery pack whose lid and modules lift out');
+const iso=(x,y,z)=>[280+(x-y)*62,206+(x+y)*27-z*54];
+const block=(p,x,y,z,w,d,h,c)=>{const q=(a,b,e)=>iso(x+a*w,y+b*d,z+e*h).map(v=>v.toFixed(1)).join(' '),f=(pts,o)=>{el('path',{d:'M'+pts.join('L')+'Z',fill:c},p);if(o)el('path',{d:'M'+pts.join('L')+'Z',fill:DARK,opacity:o},p)};
+ f([q(0,1,0),q(1,1,0),q(1,1,1),q(0,1,1)],.18);f([q(1,0,0),q(1,1,0),q(1,1,1),q(1,0,1)],.36);f([q(0,0,1),q(1,0,1),q(1,1,1),q(0,1,1)],0)};
+block(s,-2.1,-1.3,-.35,4.2,2.6,.3,HAZE);const M=[];
+for(let i=0;i<4;i++)for(let j=0;j<2;j++){const g=el('g',{},s);block(g,-1.95+i*1,-1.15+j*1.2,-.05,.86,1.06,.5,i===2&&j===1?CLAY:PALE);M.push([g,i===2&&j===1])}
+const lid=el('g',{},s);block(lid,-2.1,-1.3,.5,4.2,2.6,.14,SOFT);
+draws.vr=t=>{lid.setAttribute('transform',`translate(0 ${-118*seg(t,0,.6)})`);lid.setAttribute('opacity',1-.35*seg(t,.2,.7));M.forEach(([g,k])=>g.setAttribute('transform',`translate(0 ${k?-58*seg(t,.55,1):0})`))};
+}
+{ /* separator: magnet holds iron, eddy currents throw aluminium, the rest drops */
+const s=svg('eddy','0 0 1000 330','Simplified separator: a belt sends three kinds of waste into three bins');
+el('rect',{x:110,y:112,width:450,height:60,rx:30,fill:'none',stroke:HAZE,'stroke-width':9},s);[140,530].forEach(x=>{el('circle',{cx:x,cy:142,r:21,fill:x>500?CLAY:SOFT},s);el('circle',{cx:x,cy:142,r:5,fill:DARK},s)});
+[[430,'Iron',DARK],[600,'Other',HAZE],[790,'Aluminium',PALE]].forEach(([x,n])=>{L(s,[[x,236],[x+8,292],[x+122,292],[x+130,236]],SOFT,6);const t=el('text',{x:x+65,y:322,'text-anchor':'middle',fill:'#b9cbcb','font-size':22,'font-family':'Times New Roman,Times,serif'},s);t.textContent=n});
+const kinds=['i','o','a'],Q=[];for(let i=0;i<15;i++){const k=kinds[(i*7)%3],e=k==='i'?el('rect',{x:-9,y:-9,width:18,height:18,rx:3,fill:'#0f2329',stroke:HAZE,'stroke-width':2.5},s):k==='o'?el('circle',{r:9.5,fill:HAZE},s):el('path',{d:'M-11 8L0-11L11 8Z',fill:PALE},s);Q.push([e,k,i])}
+draws.eddy=t=>Q.forEach(([e,k,i])=>{let u=t*2.35-i*.09+.06,x,y;const j=(i%5)*17;                       // u<1 on the belt, then off the end
+ if(u<1){x=150+380*Math.max(0,u);y=98;e.setAttribute('opacity',u<-.0?0:1)}else{const v=Math.min(1,(u-1)/.34);e.setAttribute('opacity',1);
+  if(k==='i'){const a=-Math.PI/2+Math.PI*Math.min(1,v*1.7),w=Math.max(0,(v-.59)/.41);x=530+44*Math.cos(a)-(48+(4-i%5)*9)*w*.8;y=142+44*Math.sin(a)+92*w-(i%2)*4*w}
+  else if(k==='o'){x=530+(100+j)*v;y=98+176*v*v}else{x=530+(290+j)*v;y=98-190*v*(1-v)*1.1+176*v*v}}
+ e.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`)});
+}
+/* sliders: each picture plays once by itself when it scrolls into view, then it is yours */
+for(const id in draws){const r=document.getElementById('r-'+id);let raf=0,mine=false;const set=v=>{r.value=v*100;draws[id](v)};
+  r.addEventListener('input',()=>{mine=true;cancelAnimationFrame(raf);draws[id](r.value/100)});
+  if(calm){set(id==='elv'?1:id==='eddy'?.62:0);continue}
+  set(0);const o=new IntersectionObserver(e=>{if(!e[0].isIntersecting||mine)return;o.disconnect();const t0=performance.now(),len=id==='eddy'?5200:2600;
+    const step=n=>{if(mine)return;const k=Math.min(1,(n-t0)/len);set(id==='eddy'?k:ease(k));if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)},{threshold:.6});o.observe(document.getElementById('s-'+id))}
+
+const INFO={
+elv:['Electric lightweight vehicle','I helped take the vehicle from incoming parts to final functional tests with the project team. I checked parts against the drawings, reworked the ones that didn’t fit, fitted the steering, brakes and drivetrain, and integrated the motor, battery, sensors and wiring.','Internship, G-SCOP laboratory, Grenoble, 2026. Assembly, dimensional inspection, e-drive, 5S.'],
+chassis:['Chassis and suspension','I built the ANSYS beam model of the chassis and checked it under static, frontal-impact and torsion loads. Torsion was the hardest case. I also designed the bolt-on double-wishbone front suspension, from three concepts to a full SOLIDWORKS assembly.','Small-V, a Vhélio vehicle upgrade for a client, 2025 to 2026, team of 6. ANSYS, SOLIDWORKS.'],
+fail:['Predicting machine failures','We trained models to warn when a machine is about to fail. Failures are rare, about 3 in every 100 records, so a simple model misses most of them. We compared five types of model on 10,000 machine records, and the final one spotted most of the failures.','Grenoble INP, 2026, team of 4. R, caret, neural network, SVM.'],
+nut:['3D-printed nutcracker','We’re using topology optimisation to keep metal only where the part needs it, then rebuilding the shape and planning how to print it, including build direction and supports. It’s still in progress.','Grenoble INP, since November 2026, team of 5. SOLIDWORKS, Altair Inspire, Rhino.'],
+vr:['VR battery training','I’m designing training that lets technicians practise taking electric vehicle batteries apart before they touch live high voltage. It includes a 42-part battery model and feedback based on how serious each mistake is. It’s still in progress.','Grenoble INP, since October 2026, individual. SkyReal VR, FMEA, process design.'],
+eddy:['Eddy current separator','We built a prototype that sorts light waste into ferrous metal, non-ferrous metal and everything else. It went from CAD through welding and lathe work to electrical testing.','IOE Thapathali, Nepal, 2023, team of 5. SOLIDWORKS, welding, lathe, GD&T.']};
+const dlg=document.getElementById('dlg');
+document.querySelectorAll('[data-d]').forEach(b=>{b.setAttribute('aria-label','Learn more about '+INFO[b.dataset.d][0]);b.onclick=()=>{const[t,a,k]=INFO[b.dataset.d];document.getElementById('dt').textContent=t;document.getElementById('d1').textContent=a;document.getElementById('d2').textContent=k;dlg.showModal()}});
+document.getElementById('dx').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 }
 </script>
 </body>
