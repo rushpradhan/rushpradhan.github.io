@@ -4,33 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rush Pradhan</title>
-<meta name="description" content="Rush Pradhan: mechanical design, simulation, prototyping and production data. Master's student at Grenoble INP.">
+<meta name="description" content="Rush Pradhan, industrial engineering student at Grenoble INP. Mechanical design, simulation, prototyping and data.">
 <meta property="og:title" content="Rush Pradhan">
 <meta property="og:description" content="Mechanical design, simulation, prototyping and production data.">
 <meta property="og:image" content="https://rushpradhan.github.io/banner.png">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23e9e9e6'/><text x='16' y='24' text-anchor='middle' font-family='Times New Roman,serif' font-size='25' fill='%231f1f1e'>R</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231f3f49'/><text x='16' y='24' text-anchor='middle' font-family='Times New Roman,serif' font-size='25' fill='%23ece4d4'>R</text></svg>">
 <style>
-:root{--bg:#f3f3f1;--tile:#e9e9e6;--ink:#1f1f1e;--mute:#696966;--line:#d6d6d2}
+:root{--deep:#1f3f49;--pale:#ece4d4;--haze:#a9bfc0;--bg:#d6cbb6;--ink:#1c343c;--mute:#4f5f5f;--line:#b5aa94;--clay:#d79a78}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;background:var(--deep)}
 body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 "Times New Roman",Times,"Liberation Serif",serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
 h1,h2,h3{font-weight:400;letter-spacing:-.015em;line-height:1.1;text-wrap:balance}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#a5a5a0}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--clay)}
 a:hover{text-decoration-color:currentColor}
-:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:4px}
+:focus-visible{outline:2px solid var(--clay);outline-offset:4px;border-radius:4px}
 .w{max-width:1020px;margin:auto;padding-inline:24px}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 30px;padding-block:18px;font-size:17px;color:var(--mute)}
-nav a{text-decoration:none;padding-block:9px}nav a:hover{color:var(--ink)}
-.hero{text-align:center}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 30px;padding-block:18px;font-size:17px;color:var(--haze)}
+nav a{text-decoration:none;padding-block:9px}nav a:hover{color:var(--pale)}
+.hero{text-align:center;background:var(--deep);color:var(--pale);padding-bottom:clamp(40px,6vw,76px)}
+.night{background:var(--deep);color:var(--pale);--line:#3d5c65;--mute:#a9bfc0;margin-top:clamp(80px,11vw,140px);padding-bottom:clamp(80px,11vw,140px)}
+.night section:first-child{padding-top:clamp(70px,10vw,120px)}
+main section{padding-top:clamp(70px,10vw,120px)}
 h1{font-size:clamp(3.1rem,7.4vw,5.6rem);letter-spacing:-.03em;margin-top:clamp(36px,6vw,76px)}
 .intro{max-width:34em;margin:18px auto 0;font-size:clamp(1.2rem,2vw,1.45rem);line-height:1.4;text-wrap:balance}
-.intro p+p{color:var(--mute);font-size:1.15rem;margin-top:14px}
+.intro p+p{color:var(--haze);font-size:1.15rem;margin-top:14px}
 #rig{display:block;width:100%;max-width:860px;height:auto;margin:clamp(20px,4vw,44px) auto 0;touch-action:pan-y;user-select:none}
 #rig .grab{cursor:grab;touch-action:none}#rig .grab:active{cursor:grabbing}
-.ctl{display:flex;flex-wrap:wrap;gap:2px 30px;align-items:center;justify-content:center;padding-top:22px;color:var(--mute);font-size:17px}
+.ctl{display:flex;flex-wrap:wrap;gap:2px 30px;align-items:center;justify-content:center;padding-top:22px;color:var(--haze);font-size:17px}
 .ctl label{display:flex;gap:14px;align-items:center}
-input[type=range]{accent-color:#5c5c58;width:180px;height:44px}
+input[type=range]{accent-color:var(--clay);width:180px;height:44px}
 .ctl output{min-width:15em;text-align:left;font-variant-numeric:tabular-nums}
 .ctl small{width:100%;font-size:15px}
 section{padding-top:clamp(90px,13vw,170px)}
@@ -39,35 +42,30 @@ details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px 
 summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 30px;align-items:baseline;padding-block:22px}
 summary::-webkit-details-marker{display:none}
 summary h3{font-size:clamp(1.45rem,2.6vw,1.8rem)}
-summary span{color:var(--mute)}summary span::after{content:"+";display:inline-block;width:1.3em;text-align:right}details[open] summary span::after{content:"\2212"}
-summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:#a5a5a0}
+summary span{color:var(--mute)}summary span::after{content:"+";color:#8f4f2e;display:inline-block;width:1.3em;text-align:right}details[open] summary span::after{content:"\2212"}
+summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:var(--clay)}
 .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px 56px;padding-bottom:34px}
 .in .side{color:var(--mute)}
 .more{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px;margin-top:44px}
 .more span{color:var(--mute);display:block}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.pair a{text-decoration:none;display:block;background:var(--tile);border-radius:26px;padding:34px 30px 36px;text-align:center}
-.pair img{width:100%;height:clamp(210px,25vw,290px);object-fit:contain;filter:saturate(.45);transition:filter .6s}
-.pair a:hover img{filter:none}
-.pair h3{font-size:1.6rem;margin:24px 0 8px}.pair p{color:var(--mute)}
 .pubs{list-style:none}.pubs li{padding-block:20px;border-top:1px solid var(--line)}.pubs li:last-child{border-bottom:1px solid var(--line)}
 .pubs a{font-size:1.3rem;line-height:1.3;text-decoration:none;display:block}.pubs a:hover{text-decoration:underline;text-decoration-thickness:1px}
 .pubs span,dt{color:var(--mute)}
 dl{display:grid;grid-template-columns:210px minmax(0,1fr)}dt,dd{border-top:1px solid var(--line);padding-block:15px}
-footer{text-align:center;padding-block:clamp(90px,13vw,170px) 40px}
+footer{text-align:center;background:var(--bg);padding-block:clamp(70px,10vw,120px) 34px}
 footer .big{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.15}
 footer p{margin:70px auto 0;font-size:15px;color:var(--mute);max-width:62ch}
-@media(max-width:760px){.in,.more,.pair,dl{grid-template-columns:minmax(0,1fr)}summary{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border:0;padding-top:2px}nav{gap:0 20px}#rig{width:112%;margin-left:-6%}.ctl output{text-align:center}}
+@media(max-width:760px){.in,.more,dl{grid-template-columns:minmax(0,1fr)}summary{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border:0;padding-top:2px}nav{gap:0 22px}.ctl output{text-align:center}.ctl label{white-space:nowrap}input[type=range]{width:130px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="hero"><div class="w">
-  <nav><a href="#work">Work</a><a href="#drawings">Drawings</a><a href="#papers">Papers</a><a href="#background">Background</a><a href="https://www.linkedin.com/in/rush-pradhan/">LinkedIn</a></nav>
+  <nav><a href="#work">Work</a><a href="#papers">Papers</a><a href="#background">Background</a><a href="https://www.linkedin.com/in/rush-pradhan/">LinkedIn</a></nav>
   <h1 id="top">Rush Pradhan</h1>
-  <div class="intro"><p>I take machines from concept to tested prototype: design, simulation, hands-on building, and data to find what goes wrong.</p><p>Master’s student in industrial engineering at Grenoble INP.</p></div>
-  <svg id="rig" viewBox="-640 -400 1280 610" role="img" aria-label="Front view of a double-wishbone suspension. Drag a wheel up or down and the linkage follows."></svg>
-  <div class="ctl"><label for="lift">Lift a wheel <input type="range" id="lift" min="-60" max="80" value="0"></label><output id="read"></output><small>Or drag either wheel. A simplified linkage, for illustration.</small></div>
+  <div class="intro"><p>I’m passionate about building machines and understanding how they work, from the first sketch to the workshop floor.</p><p>Studying industrial engineering at Grenoble INP, and always learning.</p></div>
+  <svg id="rig" viewBox="-640 -400 1280 610" role="img" aria-label="Front view of a double-wishbone suspension. Simplified. Drag a wheel up or down and the linkage follows."></svg>
+  <div class="ctl"><label for="lift"><span>Left wheel: down</span> <input type="range" id="lift" min="-70" max="70" value="0" aria-label="Move the left wheel down or up"> up</label><output id="read"></output><small>You can also drag either wheel up or down. Let go and it springs back.</small></div>
 </div></div>
 <main class="w">
 <section id="work"><h2>Work</h2>
@@ -84,10 +82,8 @@ footer p{margin:70px auto 0;font-size:15px;color:var(--mute);max-width:62ch}
     <li>Bugatti Bolide surface model <span>Full body in SOLIDWORKS surfacing. Personal project.</span></li>
   </ul>
 </section>
-<section id="drawings"><h2>3D drawings</h2><div class="pair">
-  <a href="ev-charging.html" target="_blank" rel="noopener"><img src="ev-charging.webp" width="988" height="765" loading="lazy" alt="Electric car plugged into a charger, with a battery cell cut open below"><h3>How an electric car charges</h3><p>Change the charger power and see why the last 20% is so slow.</p></a>
-  <a href="film-projector.html" target="_blank" rel="noopener"><img src="film-projector.webp" width="902" height="828" loading="lazy" alt="Film projector with lamp, film strip, Maltese cross, lens and screen"><h3>How a film projector freezes every frame</h3><p>Switch the shutter off and watch the picture smear.</p></a>
-</div></section>
+</main>
+<div class="night"><div class="w">
 <section id="papers"><h2>Papers</h2><ul class="pubs">
   <li><a href="https://doi.org/10.3126/injet-indev.v2i1.82494">Lifecycle cost and carbon emissions evaluation of electric and gasoline vehicles in Kathmandu</a><span>First author, IJETID, 2025</span></li>
   <li><a href="https://doi.org/10.3126/jiee.v9i1.82593">Design, fabrication, and testing of trommel screening machine for fertilizer grading</a><span>Co-author, JIEE, 2026</span></li>
@@ -101,13 +97,13 @@ footer p{margin:70px auto 0;font-size:15px;color:var(--mute);max-width:62ch}
   <dt>Data</dt><dd>R, machine learning, statistics, SQL, Python (basics)</dd>
   <dt>Workshop and quality</dt><dd>Inspection, metrology, FMEA, 5S, welding, lathe, drilling and milling</dd>
   <dt>Languages</dt><dd>English (C1), French (B1), Nepali (native)</dd></dl></section>
-</main>
-<footer><div class="w"><a class="big" href="https://www.linkedin.com/in/rush-pradhan/">Say hello on LinkedIn</a><p>Built with AI help (Claude). The 3D drawings also use <a href="https://github.com/Moh4696/inkworks-skill">Inkworks</a>, an open-source drawing kit, and their numbers are simplified. <a href="https://github.com/rushpradhan">GitHub</a></p></div></footer>
+</div></div>
+<footer><div class="w"><a class="big" href="https://www.linkedin.com/in/rush-pradhan/">Say hello on LinkedIn</a><p>Website built with AI help (Claude). <a href="https://github.com/rushpradhan">GitHub</a></p></div></footer>
 <script>
 {
 /* Double wishbone, front view, in millimetres. Each side is solved as a four-bar linkage:
    the lower arm sets the lower ball joint, the upper ball joint is where two circles meet. */
-const S=document.getElementById('rig'),NS='http://www.w3.org/2000/svg',D='#3b3b39',C='#a9a9a4',B='#7d7d78';
+const S=document.getElementById('rig'),NS='http://www.w3.org/2000/svg',D='#122a32',F='#ece4d4',C='#8fabaf',B='#d79a78';
 const el=(t,a,p=S)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
 const P0=[120,0],P1=[150,165],LOW=265,UP=212,HUB=178,TOP=[128,318];
 const solve=t=>{                                   // t = height of the lower ball joint
@@ -117,18 +113,19 @@ const solve=t=>{                                   // t = height of the lower ba
 const REST=-18,R=218,rest=solve(REST);
 const sides=[-1,1].map(s=>{
   const g=el('g',{transform:`scale(${s} -1)`});
-  const road=el('rect',{x:330,width:330,height:400,rx:10,fill:'#dcdcd8'},g);
+  const road=el('rect',{x:330,width:330,height:400,rx:10,fill:'#315560'},g);
   const low=el('line',{stroke:C,'stroke-width':15,'stroke-linecap':'round'},g),upr=el('line',{stroke:C,'stroke-width':12,'stroke-linecap':'round'},g);
   const spring=el('path',{fill:'none',stroke:B,'stroke-width':6,'stroke-linejoin':'round','stroke-linecap':'round'},g);
   const w=el('g',{class:'grab'},g);
+  el('rect',{x:-40,y:HUB/2-R-30,width:270,height:2*R+60,fill:'transparent'},w);   // generous area to grab
   el('rect',{x:-30,y:-4,width:60,height:HUB+8,rx:14,fill:C},w);el('rect',{x:0,y:HUB/2-16,width:100,height:32,fill:C},w);
   el('rect',{x:62,y:HUB/2-R,width:112,height:2*R,rx:46,fill:D},w);
-  for(let i=-4;i<=4;i++)el('rect',{x:84,y:HUB/2+i*46-5,width:68,height:10,rx:5,fill:'#5d5d59'},w);
-  const j=[0,1,2,3].map(()=>el('circle',{r:9,fill:'#f3f3f1',stroke:D,'stroke-width':4},g));
+  for(let i=-4;i<=4;i++)el('rect',{x:84,y:HUB/2+i*46-5,width:68,height:10,rx:5,fill:'#3f5f68'},w);
+  const j=[0,1,2,3].map(()=>el('circle',{r:9,fill:F,stroke:D,'stroke-width':4},g));
   return{s,g,road,low,upr,spring,w,j,y:0,v:0,to:0,held:false}});
 const frame=el('g',{transform:'scale(1 -1)'});
-el('path',{d:`M${-P0[0]} 0H${P0[0]}L${P1[0]} 165L${TOP[0]} 318H${-TOP[0]}L${-P1[0]} 165Z`,fill:'none',stroke:D,'stroke-width':18,'stroke-linejoin':'round'},frame);
-el('path',{d:`M${-P1[0]} 165H${P1[0]}M${-P0[0]} 0L${P1[0]} 165M${P0[0]} 0L${-P1[0]} 165`,stroke:D,'stroke-width':8},frame);
+el('path',{d:`M${-P0[0]} 0H${P0[0]}L${P1[0]} 165L${TOP[0]} 318H${-TOP[0]}L${-P1[0]} 165Z`,fill:'none',stroke:F,'stroke-width':18,'stroke-linejoin':'round'},frame);
+el('path',{d:`M${-P1[0]} 165H${P1[0]}M${-P0[0]} 0L${P1[0]} 165M${P0[0]} 0L${-P1[0]} 165`,stroke:F,'stroke-width':8},frame);
 const line=(e,a,b)=>{e.setAttribute('x1',a[0]);e.setAttribute('y1',a[1]);e.setAttribute('x2',b[0]);e.setAttribute('y2',b[1])};
 function coil(a,b){const n=9,dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;let d=`M${a}`;
   for(let i=0;i<=n*2;i++){const t=.16+.68*i/(n*2),k=i===0||i===n*2?0:(i%2?22:-22);d+=`L${a[0]+dx*t+nx*k} ${a[1]+dy*t+ny*k}`}return d+`L${b}`}
@@ -138,21 +135,21 @@ function draw(q){const r=solve(REST+q.y),deg=(r.tilt-rest.tilt)*180/Math.PI;q.de
   q.w.setAttribute('transform',`translate(${r.b}) rotate(${-deg})`);
   [P0,r.b,P1,r.up].forEach((p,i)=>{q.j[i].setAttribute('cx',p[0]);q.j[i].setAttribute('cy',p[1])});
   q.road.setAttribute('y',r.b[1]+HUB/2-R-400)}
-const read=document.getElementById('read'),lift=document.getElementById('lift'),clamp=v=>Math.max(-60,Math.min(80,v));
+const read=document.getElementById('read'),lift=document.getElementById('lift'),clamp=v=>Math.max(-70,Math.min(70,v));
 let last=sides[0];
-const say=()=>{const y=Math.round(last.y),d=last.deg;read.textContent=`Travel ${y>0?'+':''}${y} mm, wheel tilt ${Math.abs(d).toFixed(1)}°`};
+const say=()=>{const y=Math.round(last.y),d=last.deg;read.textContent=y===0?'Wheel at rest':`${Math.abs(y)} mm ${y>0?'up':'down'}, tilted ${Math.abs(d).toFixed(1)}°`};
 sides.forEach(q=>{let y0,v0;
-  q.w.addEventListener('pointerdown',e=>{q.held=true;last=q;y0=e.clientY;v0=q.y;q.w.setPointerCapture(e.pointerId);e.preventDefault();run()});
-  q.w.addEventListener('pointermove',e=>{if(q.held)q.to=clamp(v0+(y0-e.clientY)*1280/S.getBoundingClientRect().width)});
-  const end=()=>{q.held=false;q.to=0;manual=0;run()};q.w.addEventListener('pointerup',end);q.w.addEventListener('pointercancel',end)});
-let manual=0,seen=true,raf=0,t0=0,time=0;
-lift.addEventListener('input',()=>{manual=1;last=sides[0];sides[0].to=+lift.value;run()});
+  q.w.addEventListener('pointerdown',e=>{q.held=true;idle=false;last=q;y0=e.clientY;v0=q.y;q.w.setPointerCapture(e.pointerId);e.preventDefault();run()});
+  q.w.addEventListener('pointermove',e=>{if(q.held){q.to=clamp(v0+(y0-e.clientY)*1280/S.getBoundingClientRect().width);run()}});
+  const end=()=>{if(!q.held)return;q.held=false;q.to=0;if(q===sides[0]){manual=0;lift.value=0}run()};q.w.addEventListener('pointerup',end);q.w.addEventListener('pointercancel',end)});
+let manual=0,idle=true,seen=true,raf=0,t0=0,time=0;
+lift.addEventListener('input',()=>{manual=1;idle=false;last=sides[0];sides[0].to=+lift.value;run()});
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const bump=t=>26*Math.max(0,Math.sin(t))**4;     // the road when nobody is touching it
 function tick(now){raf=0;const dt=Math.min(.033,(now-t0)/1000||.016);t0=now;time+=dt;let busy=false;
-  sides.forEach((q,i)=>{const hand=q.held||(manual&&i===0);if(!hand)q.to=calm?0:bump(time*.7+i*2.2);
+  sides.forEach((q,i)=>{const hand=q.held||(manual&&i===0);if(!hand)q.to=calm||!idle?0:bump(time*.7+i*2.2);
     const k=hand?300:70,c=hand?32:15;q.v+=((q.to-q.y)*k-q.v*c)*dt;q.y+=q.v*dt;if(Math.abs(q.v)>.3||Math.abs(q.to-q.y)>.2)busy=true;draw(q)});
-  if(!manual&&document.activeElement!==lift)lift.value=Math.round(sides[0].y);say();if(seen&&(!calm||busy))run()}
+  say();if(seen&&(busy||(idle&&!calm)||sides.some(q=>q.held)))run()}
 const run=()=>{if(!raf)raf=requestAnimationFrame(tick)};
 const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)run()});io.observe(S);
 sides.forEach(draw);say();run();
